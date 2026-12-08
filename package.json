@@ -1,0 +1,13 @@
+{
+  "name": "india-public-math",
+  "version": "1.0.0",
+  "description": "Dependency-free calculators for Indian public data: FY 2026-27 income tax, BH-series road tax, car tax shock, PM2.5 in cigarettes, National AQI bands.",
+  "type": "module",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "scripts": { "test": "node --test test/index.test.js" },
+  "keywords": ["india", "income tax", "new regime", "bh series", "road tax", "aqi", "pm2.5", "cpcb"],
+  "license": "MIT",
+  "homepage": "https://www.india-monitor.com",
+  "author": "India Monitor"
+}
